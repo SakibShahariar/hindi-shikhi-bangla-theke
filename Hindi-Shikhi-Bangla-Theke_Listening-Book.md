@@ -121,6 +121,15 @@
 
 Roman spelling দেখে উচ্চারণ শেখার সময় বাংলা উচ্চারণ-ইঙ্গিতকে অগ্রাধিকার দিন। অঞ্চলভেদে কথ্য উচ্চারণে সামান্য পার্থক্য থাকতে পারে।
 
+### এই বইয়ের বানান-অডিটের নিয়ম
+
+- aa, ee, oo দিয়ে দীর্ঘ স্বর বোঝানো হয়েছে। তাই daada, naani, chaacha-এর মতো শব্দে দীর্ঘ স্বর স্পষ্ট করে পড়ুন।
+- ladka/ladki এবং padhna-তে Roman d সাধারণ দ নয়; জিহ্বা দ্রুত মুড়িয়ে বলা হিন্দি flap-ধ্বনি (ṛ)-এর কাছাকাছি। সহজ বানান অপরিবর্তিত রাখা হয়েছে, যাতে নতুন শিক্ষার্থীর পড়া কঠিন না হয়।
+- chhah ছয়-এর একটি প্রচলিত Roman রূপ; দৈনন্দিন কথায় chhe-ও শোনা যায়। দুটিই চিনে রাখুন।
+- tum-এর সঙ্গে kaise (পুরুষ) এবং kaisi (নারী) হতে পারে। aap-এর সম্মানসূচক ক্রিয়ায়ও ব্যক্তির লিঙ্গ অনুযায়ী ja rahe/ja rahi, aayenge/aayengi ইত্যাদি বদলায়।
+- main Bangladesh se hoon পরিচয় বা উৎস বোঝায়—“আমি বাংলাদেশ থেকে এসেছি/আমি বাংলাদেশি”। এটি “আমি এখন বাংলাদেশ থেকে আসছি” বোঝায় না।
+- এই বইয়ে সহজে পড়ার জন্য diacritic (যেমন ṛ, ṭ) ব্যবহার করা হয়নি। বন্ধনীর উচ্চারণ-ইঙ্গিতগুলোই প্রয়োজনীয় জায়গায় আসল ধ্বনির কাছাকাছি যেতে সাহায্য করবে।
+
 ---
 
 ## ধাপে ধাপে শেখা
@@ -136,7 +145,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | namaste! | নমস্কার! |
 | mera naam ... hai. | আমার নাম ... |
 | aapka naam kya hai? | আপনার নাম কী? |
-| main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি / আমি বাংলাদেশি। |
+| main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি। |
 | aap kahaan se hain? | আপনি কোথা থেকে এসেছেন? |
 
 **মনে রাখুন:** kya দিয়ে কী জানতে চান, আর kahaan দিয়ে জায়গা জানতে চান।
@@ -155,7 +164,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | yeh | এই / এটি |
 
 উদাহরণ:
-- tum kaise ho? — তুমি কেমন আছ?
+- tum kaise ho? — তুমি কেমন আছ? (পুরুষকে); নারীকে বললে tum kaisi ho?
 - aap kaise hain? — আপনি কেমন আছেন?
 - woh mera dost hai. — সে আমার বন্ধু।
 - yeh mera ghar hai. — এটি আমার বাড়ি।
@@ -178,7 +187,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 উদাহরণ:
 - aap kahaan hain? — আপনি কোথায়?
 - yeh kya hai? — এটা কী?
-- aap kab aayenge? — আপনি কখন আসবেন?
+- aap kab aayenge? — আপনি কখন আসবেন? (পুরুষ); নারীকে বললে aap kab aayengi?
 - yeh kiska hai? — এটা কার?
 
 ### পাঠ ৪ — চাওয়া ও প্রয়োজন
@@ -348,16 +357,16 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | behen | বোন |
 | beta | ছেলে |
 | beti | মেয়ে |
-| dada | দাদু / পিতামহ |
-| dadi | দাদী |
-| nana | নানা |
-| nani | নানী |
-| chacha | চাচা |
-| chachi | চাচী |
-| mama | মামা |
-| mami | মামী |
+| daada | দাদু / পিতামহ |
+| daadi | দাদী |
+| naana | নানা |
+| naani | নানী |
+| chaacha | চাচা |
+| chaachi | চাচী |
+| maama | মামা |
+| maami | মামী |
 | bua | ফুফু |
-| phupha | ফুফা |
+| phoopha | ফুফা |
 | saas | শাশুড়ি |
 | sasur | শ্বশুর |
 | bahu | বউমা |
@@ -365,8 +374,8 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | pati | স্বামী |
 | patni | স্ত্রী |
 | bachcha | বাচ্চা |
-| ladka | ছেলে |
-| ladki | মেয়ে |
+| ladka | ছেলে (উচ্চারণে laṛka-র কাছাকাছি) |
+| ladki | মেয়ে (উচ্চারণে laṛki-র কাছাকাছি) |
 | aadmi | লোক / মানুষ |
 | aurat | নারী |
 | dost | বন্ধু |
@@ -421,7 +430,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | hansna | হাসা |
 | rona | কাঁদা |
 | likhna | লেখা |
-| padhna | পড়া |
+| padhna | পড়া (উচ্চারণে paṛhna-র কাছাকাছি) |
 | seekhna | শেখা |
 | kaam karna | কাজ করা |
 | aaraam karna | বিশ্রাম করা |
@@ -473,7 +482,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | daftar | অফিস |
 | mandir | মন্দির |
 | masjid | মসজিদ |
-| rasta | রাস্তা |
+| raasta | রাস্তা |
 | pul | ব্রিজ |
 | nadi | নদী |
 | gaon | গ্রাম |
@@ -498,7 +507,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 
 | ১ | ২ | ৩ | ৪ | ৫ | ৬ | ৭ | ৮ | ৯ | ১০ |
 |---|---|---|---|---|---|---|---|---|---|
-| ek | do | teen | chaar | paanch | chhah | saat | aath | nau | das |
+| ek | do | teen | chaar | paanch | chhah (কথ্য chhe) | saat | aath | nau | das |
 
 | ১১ | ১২ | ১৩ | ১৪ | ১৫ | ১৬ | ১৭ | ১৮ | ১৯ | ২০ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -630,7 +639,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | 57 | sir mein dard hai. | মাথায় ব্যথা আছে. |
 | 58 | pet mein dard hai. | পেটে ব্যথা আছে. |
 | 59 | mujhe khaansi hai. | আমার কাশি আছে. |
-| 60 | zukaam hua hai. | সর্দি হয়েছে. |
+| 60 | zukhaam hua hai. | সর্দি হয়েছে. |
 | 61 | mujhe chakkar aa raha hai. | আমার মাথা ঘুরছে. |
 | 62 | doctor kahaan hai? | ডাক্তার কোথায়? |
 | 63 | dawai dijiye. | ওষুধ দিন. |
