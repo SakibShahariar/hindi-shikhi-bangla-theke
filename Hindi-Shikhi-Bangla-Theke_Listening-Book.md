@@ -39,7 +39,7 @@
 | main aaunga | main aaungi | আমি আসব |
 | main seekh raha hoon | main seekh rahi hoon | আমি শিখছি |
 
-নিজের জন্য বাক্য বলার সময় উপযুক্ত রূপটি বেছে নিন। অন্য কারও কথা বললেও একই নিয়ম প্রযোজ্য।
+নিজের জন্য বাক্য বলার সময় উপযুক্ত রূপটি বেছে নিন। অন্য কারও কথা বললেও একই নিয়ম প্রযোজ্য। তবে সব রূপ শুধু বক্তার লিঙ্গ দেখে বদলায় না—যে বিশেষ্য বা ব্যক্তিকে বর্ণনা করা হচ্ছে, তার লিঙ্গও গুরুত্বপূর্ণ।
 
 ### ৩. পরিচিত সহায়ক শব্দ
 
@@ -165,11 +165,11 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 
 উদাহরণ:
 - tum kaise ho? — তুমি কেমন আছ? (পুরুষকে); নারীকে বললে tum kaisi ho?
-- aap kaise hain? — আপনি কেমন আছেন?
+- aap kaise hain? — আপনি কেমন আছেন? (পুরুষ); নারীকে বললে aap kaisi hain?
 - woh mera dost hai. — সে আমার বন্ধু।
 - yeh mera ghar hai. — এটি আমার বাড়ি।
 
-**মনে রাখুন:** aap সম্মানসূচক; এর সঙ্গে hain ও সম্মানসূচক ক্রিয়া ব্যবহার হয়।
+**মনে রাখুন:** aap সম্মানসূচক; এর সঙ্গে hain ও সম্মানসূচক ক্রিয়া ব্যবহার হয়। ব্যক্তির লিঙ্গ অনুযায়ী kaise/kaisi, ja rahe/ja rahi, aayenge/aayengi-ও বদলাতে পারে।
 
 ### পাঠ ৩ — প্রশ্ন করা
 
@@ -195,12 +195,18 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | Hindi | বাংলা |
 |---|---|
 | mujhe paani chahiye. | আমার পানি চাই। |
-| mujhe khaana chahiye. | আমার খাবার চাই। |
+| mujhe khaana chahiye. | আমার খাবার চাই / আমার খাওয়া উচিত (প্রসঙ্গ অনুযায়ী)। |
 | mujhe madad chahiye. | আমার সাহায্য দরকার। |
 | mujhe yeh pasand hai. | আমার এটা পছন্দ। |
 | mujhe yeh nahin chahiye. | আমার এটা চাই না। |
 
-**মনে রাখুন:** mujhe ... chahiye দিয়ে নিজের প্রয়োজন বা চাওয়া বোঝান।
+**মনে রাখুন:** mujhe ... chahiye দিয়ে নিজের প্রয়োজন বা চাওয়া বোঝান। khaana chahiye প্রসঙ্গ অনুযায়ী “খাবার চাই” অথবা “খাওয়া উচিত” বোঝাতে পারে; শুধু খাবার চাওয়ার ক্ষেত্রে দোকানে/বাড়িতে mujhe khaana chahiye স্বাভাবিক।
+
+### আরও কিছু ব্যবহারিক ব্যাকরণ-ইঙ্গিত
+
+- mera/meri/mere (আমার), aapka/aapki/aapke (আপনার) ইত্যাদির রূপ সাধারণত যার মালিকানা বোঝানো হচ্ছে সেই বিশেষ্যের লিঙ্গ ও বচন অনুযায়ী বদলায়—বক্তার লিঙ্গ অনুযায়ী নয়। যেমন mera ghar (আমার বাড়ি), meri kitaab (আমার বই)।
+- বিশেষণও অনেক সময় বিশেষ্যের সঙ্গে বদলায়: achha ladka, achhi ladki; achhe ladke. তাই তালিকায় kaala, hara, peela-র মতো রূপগুলো মূলত পুংলিঙ্গ একবচন রূপ।
+- ক্রিয়ার অতীত রূপে কর্তার লিঙ্গ গুরুত্বপূর্ণ: main gaya (পুরুষ বক্তা), main gayi (নারী বক্তা)। কিন্তু প্রতিটি বাক্যে একই নিয়ম সরাসরি বসে না; বাক্যের গঠন অনুযায়ী রূপ বদলাতে পারে।
 
 ### পাঠ ৫ — না বলা
 
@@ -220,8 +226,8 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 |---|---|
 | main kha raha / rahi hoon. | আমি খাচ্ছি। |
 | main ja raha / rahi hoon. | আমি যাচ্ছি। |
-| woh so raha / rahi hai. | সে ঘুমাচ্ছে। |
-| aap kya kar rahe / rahi hain? | আপনি কী করছেন? |
+| woh so raha hai. (পুরুষ) / woh so rahi hai. (নারী) | সে ঘুমাচ্ছে। |
+| aap kya kar rahe hain? (পুরুষ) / aap kya kar rahi hain? (নারী) | আপনি কী করছেন? |
 | baarish ho rahi hai. | বৃষ্টি হচ্ছে। |
 
 **মনে রাখুন:** পুরুষ বক্তার ক্ষেত্রে raha, নারী বক্তার ক্ষেত্রে rahi। aap-এর ক্ষেত্রেও যার সঙ্গে কথা বলছেন তার লিঙ্গ অনুযায়ী rahe/rahi বেছে নিন।
@@ -321,7 +327,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | aapko | আপনাকে |
 | isko | একে |
 | usko | ওকে |
-| mera / meri / mere | আমার |
+| mera / meri / mere | আমার (পরের বিশেষ্যের লিঙ্গ/বচন অনুযায়ী রূপ বদলায়) |
 | tera / teri / tere | তোমার |
 | uska / uski / uske | তার |
 | iska / iski / iske | এর |
@@ -343,7 +349,8 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | kiska / kiski? | কার? |
 | kidhar? | কোনদিকে? |
 | arey! | আরে! |
-| hai / nahin | হয় / আছে — না |
+| hai | হয় / আছে |
+| nahin | না / নয় |
 | theek hai | ঠিক আছে |
 | dekho / suno / chalo | দেখো / শোনো / চলো |
 
@@ -355,7 +362,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | pitaji / papa | বাবা |
 | bhai | ভাই |
 | behen | বোন |
-| beta | ছেলে |
+| beta | ছেলে সন্তান / পুত্র |
 | beti | মেয়ে |
 | daada | দাদু / পিতামহ |
 | daadi | দাদী |
@@ -434,7 +441,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | seekhna | শেখা |
 | kaam karna | কাজ করা |
 | aaraam karna | বিশ্রাম করা |
-| yaad karna | মনে করা |
+| yaad karna | মনে রাখা / মুখস্থ করা / স্মরণ করা |
 | samajhna | বোঝা |
 | jaanna | জানা |
 | chaahna | চাওয়া |
@@ -492,16 +499,16 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 
 | English letters | মানে |
 |---|---|
-| kaala | কালো |
+| kaala | কালো (পুংলিঙ্গ রূপ; বিশেষ্যের সঙ্গে রূপ বদলায়) |
 | safed | সাদা |
 | laal | লাল |
-| hara | সবুজ |
-| peela | হলুদ |
-| neela | নীল |
+| hara | সবুজ (পুংলিঙ্গ রূপ; বিশেষ্যের সঙ্গে রূপ বদলায়) |
+| peela | হলুদ (পুংলিঙ্গ রূপ; বিশেষ্যের সঙ্গে রূপ বদলায়) |
+| neela | নীল (পুংলিঙ্গ রূপ; বিশেষ্যের সঙ্গে রূপ বদলায়) |
 | gulabi | গোলাপি |
 | narangi | কমলা |
 | baingani | বেগুনি |
-| bhoora | বাদামি |
+| bhoora | বাদামি (পুংলিঙ্গ রূপ; বিশেষ্যের সঙ্গে রূপ বদলায়) |
 
 ### সংখ্যা (Numbers)
 
@@ -559,7 +566,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 |---|---|
 | aaj | আজ |
 | kal | কাল (আগামীকাল / গতকাল) |
-| parson | পরশু |
+| parson | পরশু (গতকালের আগের দিন / আগামীকালের পরের দিন) |
 | abhi | এখন |
 | pehle | আগে |
 | baad mein | পরে |
@@ -581,20 +588,20 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | # | English letters | মানে |
 |---|---|---|
 | 1 | namaste! | নমস্কার! |
-| 2 | aap kaise hain? | আপনি কেমন আছেন? |
+| 2 | aap kaise hain? (পুরুষ) / aap kaisi hain? (নারী) | আপনি কেমন আছেন? |
 | 3 | main theek hoon. | আমি ভালো আছি. |
 | 4 | aapka naam kya hai? | আপনার নাম কী? |
 | 5 | mera naam ... hai. | আমার নাম ... |
 | 6 | aap kahaan se hain? | আপনি কোথা থেকে এসেছেন? |
-| 7 | main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি. |
+| 7 | main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি / আমি বাংলাদেশি. |
 | 8 | mujhe Hindi nahin aati. | আমি হিন্দি জানি না. |
 | 9 | main Hindi seekh raha / rahi hoon. | আমি হিন্দি শিখছি. |
 | 10 | dheere boliye. | ধীরে বলুন. |
 | 11 | phir se boliye. | আবার বলুন. |
 | 12 | mujhe samajh nahin aaya. | আমি বুঝিনি. |
 | 13 | achha, dhanyavaad. | আচ্ছা, ধন্যবাদ. |
-| 14 | suprabhaat. | সুপ্রভাত. |
-| 15 | shubh raatri. | শুভ রাত্রি. |
+| 14 | suprabhaat. | সুপ্রভাত (আনুষ্ঠানিক; কথায় namaste-ও প্রচলিত). |
+| 15 | shubh raatri. | শুভ রাত্রি (কিছুটা আনুষ্ঠানিক; কথায় good night-ও প্রচলিত). |
 | 16 | chai banao. | চা বানাও. |
 | 17 | khaana taiyaar hai. | খাবার তৈরি. |
 | 18 | baithiye. | বসুন. |
@@ -624,7 +631,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | 42 | ek kilo dijiye. | এক কিলো দিন. |
 | 43 | bazaar kahaan hai? | বাজার কোথায়? |
 | 44 | station kahaan hai? | স্টেশন কোথায়? |
-| 45 | main rasta bhool gaya / gayi. | আমি রাস্তা ভুলে গেছি. |
+| 45 | main raasta bhool gaya / gayi. | আমি রাস্তা ভুলে গেছি. |
 | 46 | daayen taraf jaaiye. | ডান দিকে যান. |
 | 47 | baayen taraf jaaiye. | বাঁ দিকে যান. |
 | 48 | seedhe jaaiye. | সোজা যান. |
@@ -648,7 +655,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | 66 | khaana khaane ke baad. | খাবার পরে. |
 | 67 | khaana khaane se pehle. | খাবার আগে. |
 | 68 | mujhe dar lag raha hai. | আমার ভয় লাগছে. |
-| 69 | aap theek ho jaayenge / jaayengi. | আপনি ভালো হয়ে যাবেন. |
+| 69 | aap theek ho jaayenge (পুরুষ) / jaayengi (নারী). | আপনি ভালো হয়ে যাবেন. |
 | 70 | apna dhyaan rakhiye. | নিজের খেয়াল রাখুন. |
 | 71 | mujhe yeh pasand hai. | আমার এটা পছন্দ. |
 | 72 | mujhe yeh pasand nahin hai. | আমার এটা পছন্দ নয়. |
@@ -659,27 +666,27 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | 77 | aap kab aayenge / aayengi? | আপনি কখন আসবেন? |
 | 78 | main baad mein aaunga / aaungi. | আমি পরে আসব. |
 | 79 | kal main aaunga / aaungi. | কাল আমি আসব. |
-| 80 | aap kahaan ja rahe / rahi hain? | আপনি কোথায় যাচ্ছেন? |
+| 80 | aap kahaan ja rahe hain? (পুরুষ) / ja rahi hain? (নারী) | আপনি কোথায় যাচ্ছেন? |
 | 81 | main bazaar ja raha / rahi hoon. | আমি বাজারে যাচ্ছি. |
 | 82 | yeh mera ghar hai. | এটি আমার বাড়ি. |
 | 83 | yeh kiska hai? | এটি কার? |
 | 84 | yeh aapka hai. | এটি আপনার. |
-| 85 | kya aap meri madad karenge? | আপনি কি আমাকে সাহায্য করবেন? |
+| 85 | kya aap meri madad karenge? (পুরুষ) / karengi? (নারী) | আপনি কি আমাকে সাহায্য করবেন? |
 | 86 | zaroor! | অবশ্যই! |
 | 87 | bilkul sahi! | একদম ঠিক! |
 | 88 | bahut achha! | খুব ভালো! |
 | 89 | shaayad woh kal aayega / aayegi. | হয়তো সে কাল আসবে. |
 | 90 | apna khayaal rakhiye. | নিজের খেয়াল রাখুন. |
 | 91 | phir milenge. | আবার দেখা হবে. |
-| 92 | alvida. | বিদায়. |
+| 92 | alvida. | বিদায় (কিছুটা আনুষ্ঠানিক; কথায় phir milenge-ও প্রচলিত). |
 | 93 | ho gaya! | হয়ে গেছে! |
 | 94 | ruko! | থামো! |
 | 95 | dekho! | দেখো! |
 | 96 | suno! | শোনো! |
 | 97 | arey, yeh to pyaar hai. | আরে, এ তো ভালোবাসা! |
 | 98 | maa, mujhe bhookh lagi hai. | মা, আমার খিদে পেয়েছে. |
-| 99 | tum kaise ho? | তুমি কেমন আছো? |
-| 100 | main theek hoon, tum kaise ho? | আমি ভালো আছি, তুমি কেমন আছো? |
+| 99 | tum kaise ho? (পুরুষ) / kaisi ho? (নারী) | তুমি কেমন আছো? |
+| 100 | main theek hoon, tum kaise ho? (পুরুষ) / kaisi ho? (নারী) | আমি ভালো আছি, তুমি কেমন আছো? |
 
 ---
 
@@ -695,7 +702,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 ### বাজার
 
 **দোকানদার:** namaste maaji, kya chahiye?  
-**মা:** mujhe sabzi chahiye. Aalu taaza hai?  
+**মা:** mujhe sabzi chahiye. Aalu taaze hain?  
 **দোকানদার:** haan, bilkul taaza hai. Kitna doon?  
 **মা:** ek kilo dijiye. Aur yeh kitne ka hai?  
 **দোকানদার:** yeh sau rupaye ka hai.  
@@ -734,7 +741,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 | ek baja hai | একটা বাজে |
 | do baje hain | দুইটা বাজে |
 | subah ke saat baje | সকাল সাতটা |
-| shaam ke chhah baje | সন্ধ্যা ছয়টা |
+| shaam ke chhe baje | সন্ধ্যা ছয়টা |
 | raat ke nau baje | রাত নয়টা |
 
 ---
