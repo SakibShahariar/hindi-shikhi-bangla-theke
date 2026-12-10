@@ -38,7 +38,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 |---|---|
 | kya? | কী? |
 | kaun? | কে? |
-| kahan? | কোথায়? |
+| kahaan? | কোথায়? |
 | kab? | কখন? |
 | kyun? | কেন? |
 | kaise? | কেমন / কীভাবে? |
@@ -58,7 +58,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | maa | মা |
 | pitaji / papa | বাবা |
 | bhai | ভাই |
-| behan | বোন |
+| behen | বোন |
 | beta | ছেলে |
 | beti | মেয়ে |
 | dada | বড় ভাই / দাদা |
@@ -74,7 +74,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | saas | শাশুড়ি |
 | sasur | শ্বশুর |
 | bahu | বউমা |
-| daamad | জামাই |
+| daamaad | জামাই |
 | pati | স্বামী |
 | patni | স্ত্রী |
 | bachcha | বাচ্চা |
@@ -215,11 +215,11 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 
 | ১১ | ১২ | ১৩ | ১৪ | ১৫ | ১৬ | ১৭ | ১৮ | ১৯ | ২০ |
 |---|---|---|---|---|---|---|---|---|---|
-| gyarah | baarah | terah | chaudah | pandrah | solah | satrah | athaarah | unnis | bees |
+| gyarah | baarah | terah | chaudah | pandrah | solah | satrah | athaarah | unnees | bees |
 
 | ৩০ | ৪০ | ৫০ | ৬০ | ৭০ | ৮০ | ৯০ | ১০০ | ১,০০০ | ১,০০,০০০ |
 |---|---|---|---|---|---|---|---|---|---|
-| tees | chaalis | pachaas | saath | sattar | assi | nabbe | sau | hazaar | lakh |
+| tees | chaalees | pachaas | saath | sattar | assi | nabbe | sau | hazaar | lakh |
 
 | English letters | মানে |
 |---|---|
@@ -289,7 +289,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 3 | main theek hoon. | আমি ভালো আছি. |
 | 4 | aapka naam kya hai? | আপনার নাম কী? |
 | 5 | mera naam ... hai. | আমার নাম ... |
-| 6 | aap kahan se hain? | আপনি কোথা থেকে এসেছেন? |
+| 6 | aap kahaan se hain? | আপনি কোথা থেকে এসেছেন? |
 | 7 | main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি. |
 | 8 | mujhe Hindi nahin aati. | আমি হিন্দি জানি না. |
 | 9 | main Hindi seekh rahi hoon. | আমি হিন্দি শিখছি. |
@@ -312,7 +312,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 26 | mujhe pyaas lagi hai. | আমার তৃষ্ণা পেয়েছে. |
 | 27 | mujhe neend aa rahi hai. | আমার ঘুম পাচ্ছে. |
 | 28 | bachcha so raha hai. | বাচ্চা ঘুমাচ্ছে. |
-| 29 | maa kahan hai? | মা কোথায়? |
+| 29 | maa kahaan hai? | মা কোথায়? |
 | 30 | pitaji aa gaye. | বাবা এসে গেছেন. |
 | 31 | darwaaza kholiye. | দরজা খুলুন. |
 | 32 | darwaaza band keejiye. | দরজা বন্ধ করুন. |
@@ -326,14 +326,14 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 40 | mujhe woh bhi chahiye. | আমার ওটাও চাই. |
 | 41 | sabzi taaza hai? | সবজি টাটকা তো? |
 | 42 | ek kilo deejiye. | এক কিলো দিন. |
-| 43 | bazaar kahan hai? | বাজার কোথায়? |
-| 44 | station kahan hai? | স্টেশন কোথায়? |
+| 43 | bazaar kahaan hai? | বাজার কোথায়? |
+| 44 | station kahaan hai? | স্টেশন কোথায়? |
 | 45 | main rasta bhool gayi. | আমি রাস্তা ভুলে গেছি. |
 | 46 | daayeen or jaaiye. | ডান দিকে যান. |
 | 47 | baayeen or jaaiye. | বাঁ দিকে যান. |
 | 48 | seedhe jaaiye. | সোজা যান. |
-| 49 | yahan rukiye. | এখানে থামুন. |
-| 50 | kitna kiraya hai? | ভাড়া কত? |
+| 49 | yahaan rukiye. | এখানে থামুন. |
+| 50 | kitna kiraaya hai? | ভাড়া কত? |
 | 51 | paise taiyaar hain. | টাকা তৈরি আছে. |
 | 52 | bahut shukriya. | অনেক ধন্যবাদ. |
 | 53 | bas, itna hi. | ব্যস, এটুকুই. |
@@ -345,7 +345,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 59 | mujhe khaansi hai. | আমার কাশি আছে. |
 | 60 | zukaam hua hai. | সর্দি হয়েছে. |
 | 61 | mujhe chakkar aa raha hai. | আমার মাথা ঘুরছে. |
-| 62 | doctor kahan hai? | ডাক্তার কোথায়? |
+| 62 | doctor kahaan hai? | ডাক্তার কোথায়? |
 | 63 | dawai deejiye. | ওষুধ দিন. |
 | 64 | aaraam keejiye. | বিশ্রাম করুন. |
 | 65 | din mein do baar. | দিনে দুইবার. |
@@ -361,9 +361,9 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 75 | maaf keejiye. | ক্ষমা করুন. |
 | 76 | koi baat nahin. | কোনো ব্যাপার না. |
 | 77 | aap kab aayenge? | আপনি কখন আসবেন? |
-| 78 | main baad mein aaoongi. | আমি পরে আসব. |
-| 79 | kal main aaoongi. | কাল আমি আসব. |
-| 80 | aap kahan ja rahi hain? | আপনি কোথায় যাচ্ছেন? |
+| 78 | main baad mein aaungi. | আমি পরে আসব. |
+| 79 | kal main aaungi. | কাল আমি আসব. |
+| 80 | aap kahaan ja rahi hain? | আপনি কোথায় যাচ্ছেন? |
 | 81 | main bazaar ja rahi hoon. | আমি বাজারে যাচ্ছি. |
 | 82 | yeh mera ghar hai. | এটি আমার বাড়ি. |
 | 83 | yeh kiska hai? | এটি কার? |
@@ -415,7 +415,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 
 ### রাস্তা
 
-**মা:** maaf keejiye, station kahan hai?  
+**মা:** maaf keejiye, station kahaan hai?  
 **লোক:** seedhe jaaiye, phir daayeen or mudiye.  
 **মা:** kitni door hai?  
 **লোক:** paanch minute ka rasta hai.  
@@ -447,7 +447,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 
 **শুনে অর্থ বলুন:**
 
-1. aap kahan se hain?
+1. aap kahaan se hain?
 2. mujhe paani chahiye.
 3. yeh kitne ka hai?
 4. main bazaar ja rahi hoon.
