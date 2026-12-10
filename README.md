@@ -1,41 +1,36 @@
-# হিন্দি শিখি বাংলা থেকে — শোনার বই
+# সিনেমা দেখে হিন্দি শিখি — শুধু শোনার বই
 
-Learn Hindi from Bangla, listening-first.
+Learn Hindi from Bangla by **watching movies and listening** — no Hindi script, no reading, no spelling.
 
-A beginner-friendly Markdown book for Bangla speakers (made for my mom) who want to understand and speak everyday Hindi. Priority is **listening and speaking**, not reading or writing exams.
+A beginner-friendly Markdown book for Bangla speakers (made for my mom) who love Hindi movies/serials but will never learn to read Hindi letters. Priority is **watching, listening, and speaking**.
 
 ## Read the book
 
 👉 **[Hindi-Shikhi-Bangla-Theke_Listening-Book.md](./Hindi-Shikhi-Bangla-Theke_Listening-Book.md)**
 
-Every Hindi line in the book gives three things:
+There are **no Hindi characters in the book at all.** Every Hindi line is written only in Bangla pronunciation, so she can recognize it when she hears it in a movie:
 
-| Example | |
+| You hear in the movie | Meaning |
 |---|---|
-| Hindi | मैं बाज़ार जा रही हूँ। |
-| Bangla pronunciation | ম্যায়ঁ বাজার জা রহী হুঁ |
-| Bangla meaning | আমি বাজারে যাচ্ছি। |
-
-So a learner can start listening right away, without first learning Devanagari.
+| ম্যায়ঁ বাজার যা রহী হুঁ | আমি বাজারে যাচ্ছি |
+| মুঝে পানি চাহিয়ে | আমার পানি চাই |
+| আপ ক্যায়সে হ্যায়ঁ? | আপনি কেমন আছেন? |
 
 ## What's inside
 
-- Pronunciation explained in Bangla script, and common sounds Bangla speakers confuse
-- 100 everyday sentences (greetings, home, bazaar, doctor, travel)
-- ~300 most useful words, grouped by theme
-- Numbers, time, and days — how to recognize them by ear
-- 5 practical dialogues: greeting, shopping, doctor, directions, phone call
-- Ear-only grammar: just 6 patterns you actually hear all the time
-- Listening tests with answers, plus a quick phrasebook
-- A 30-day plan at 20–30 minutes a day
+- How to learn from a movie scene in 4 steps: watch with Bangla subtitles → watch again without → pause and repeat → act it out at home
+- Which movies/serials to pick for easy, clear Hindi
+- The 20 words you hear again and again in Hindi movies
+- 100 everyday sentences, only in Bangla pronunciation
+- 5 movie-style dialogues: home, bazaar, doctor, directions, a son coming home
+- Numbers, time, and days recognized by ear
+- Learning from Hindi songs (chorus lines stick by tune)
+- Words Bangla ears commonly mix up — and why not to worry
+- Listening tests with answers, plus a one-page quick reference
+- A 30-day movie plan at 15–20 minutes a day
 
-## How to listen without a teacher
+## The method
 
-1. Copy a Hindi line into Google Translate and tap the speaker icon, or
-2. Search YouTube for *"Learn Hindi through Bangla"* / *"Hindi listening practice for beginners"* and slow playback to 0.75x.
+Pick one favourite scene. Watch it with Bangla subtitles to get the story, watch it again without subtitles and just listen, pause on lines you like and say them out loud, then act the scene with family.
 
-Method for each line: **Listen → Look → Repeat aloud → Hide the pronunciation → Say it again.**
-
----
-
-*শুরুটা কঠিন নয় — প্রতিদিন অল্প করে শুনুন। আপনি ভালো করছেন!*
+> *হিন্দি হরফ শেখার কোনো দরকার নেই. সিনেমা দেখুন, শুনুন, বলে দেখুন.*
