@@ -6,30 +6,277 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 
 ---
 
-## ২০টি শব্দ
+## শব্দ — বিষয় অনুযায়ী
+
+### সর্বনাম (Pronouns)
 
 | English letters | মানে |
 |---|---|
-| arey! | আরে! |
+| main | আমি |
+| hum | আমরা |
+| tum | তুমি |
+| aap | আপনি |
+| woh | সে / ও |
+| yeh | এই |
+| woh log | তারা |
+| yeh log | এরা |
+| mujhe | আমাকে / আমার |
+| tujhe | তোমাকে |
+| aapko | আপনাকে |
+| isko | একে |
+| usko | ওকে |
+| mera / meri / mere | আমার |
+| tera / teri / tere | তোমার |
+| uska / uski / uske | তার |
+| iska / iski / iske | এর |
+| aapka / aapki / aapke | আপনার |
+| hamara / hamari / hamare | আমাদের |
+
+### প্রশ্ন শব্দ (Question words)
+
+| English letters | মানে |
+|---|---|
 | kya? | কী? |
-| kya hua? | কী হলো? |
+| kaun? | কে? |
 | kahan? | কোথায়? |
 | kab? | কখন? |
-| kaise? | কেমন? |
-| kitna? | কত? |
-| kaun? | কে? |
-| hai | হয় / আছে |
-| nahin | না |
-| mujhe | আমার / আমাকে |
-| mera / meri | আমার |
-| aap | আপনি |
-| tum | তুমি |
-| woh / yeh | সে / এই |
-| achha | ভালো |
+| kyun? | কেন? |
+| kaise? | কেমন / কীভাবে? |
+| kaisa / kaisi? | কেমন ধরনের? |
+| kitna / kitni? | কত? |
+| kiska / kiski? | কার? |
+| kidhar? | কোনদিকে? |
+| arey! | আরে! |
+| hai / nahin | হয় / আছে — না |
 | theek hai | ঠিক আছে |
-| dekho | দেখো |
-| suno | শোনো |
-| chalo | চলো |
+| dekho / suno / chalo | দেখো / শোনো / চলো |
+
+### পরিবারের মানুষ (Family)
+
+| English letters | মানে |
+|---|---|
+| maa | মা |
+| pitaji / papa | বাবা |
+| bhai | ভাই |
+| behan | বোন |
+| beta | ছেলে |
+| beti | মেয়ে |
+| dada | বড় ভাই / দাদা |
+| dadi | দাদী |
+| nana | নানা |
+| nani | নানী |
+| chacha | চাচা |
+| chachi | চাচী |
+| mama | মামা |
+| mami | মামী |
+| bua | ফুফু |
+| phupha | ফুফা |
+| saas | শাশুড়ি |
+| sasur | শ্বশুর |
+| bahu | বউমা |
+| daamad | জামাই |
+| pati | স্বামী |
+| patni | স্ত্রী |
+| bachcha | বাচ্চা |
+| ladka | ছেলে |
+| ladki | মেয়ে |
+| aadmi | লোক / মানুষ |
+| aurat | নারী |
+| dost | বন্ধু |
+| padosi | প্রতিবেশী |
+
+### শরীরের অংশ (Body)
+
+| English letters | মানে |
+|---|---|
+| sir | মাথা |
+| baal | চুল |
+| aankh | চোখ |
+| kaan | কান |
+| naak | নাক |
+| munh | মুখ |
+| daant | দাঁত |
+| jeebh | জিভ |
+| gardan | ঘাড় |
+| peeth | পিঠ |
+| kamar | কোমর |
+| haath | হাত |
+| ungli | আঙুল |
+| pair | পা |
+| ghutna | হাঁটু |
+| pet | পেট |
+| dil | মন / হার্ট |
+
+### প্রতিদিনের কাজ (Daily verbs)
+
+| English letters | মানে |
+|---|---|
+| jaana | যাওয়া |
+| aana | আসা |
+| khaana | খাওয়া |
+| peena | পান করা |
+| dekhna | দেখা |
+| sunna | শোনা |
+| bolna | বলা |
+| karna | করা |
+| lena | নেওয়া |
+| dena | দেওয়া |
+| khareedna | কেনা |
+| bechna | বেচা |
+| banaana | বানানো |
+| pakaana | রান্না করা |
+| baithna | বসা |
+| uthna | ওঠা |
+| sona | ঘুমানো |
+| nahana | গোসল করা |
+| dhona | ধোয়া |
+| chalna | চলা / হাঁটা |
+| hansna | হাসা |
+| rona | কাঁদা |
+| likhna | লেখা |
+| padhna | পড়া |
+| seekhna | শেখা |
+| kaam karna | কাজ করা |
+| aaraam karna | বিশ্রাম করা |
+| yaad karna | মনে করা |
+| samajhna | বোঝা |
+| jaanna | জানা |
+| chaahna | চাওয়া |
+| pasand karna | পছন্দ করা |
+
+### বাড়ি ও খাবার (Home and food)
+
+| English letters | মানে |
+|---|---|
+| ghar | বাড়ি |
+| kamra | ঘর (room) |
+| darwaaza | দরজা |
+| khidki | জানালা |
+| bistar | বিছানা |
+| kursi | চেয়ার |
+| mez | টেবিল |
+| chaabi | চাবি |
+| mobile | মোবাইল |
+| paani | পানি |
+| khaana | খাবার |
+| chai | চা |
+| doodh | দুধ |
+| roti | রুটি |
+| sabzi | সবজি |
+| daal | ডাল |
+| chaawal | চাল |
+| machhli | মাছ |
+| anda | ডিম |
+| phal | ফল |
+| aam | আম |
+| kela | কলা |
+| seb | আপেল |
+
+### জায়গা (Places)
+
+| English letters | মানে |
+|---|---|
+| bazaar | বাজার |
+| dukaan | দোকান |
+| station | স্টেশন |
+| aspatal | হাসপাতাল |
+| doctor | ডাক্তার |
+| school | স্কুল |
+| college | কলেজ |
+| daftar | অফিস |
+| mandir | মন্দির |
+| masjid | মসজিদ |
+| rasta | রাস্তা |
+| pul | ব্রিজ |
+| nadi | নদী |
+| gaon | গ্রাম |
+| shahar | শহর |
+
+### রং (Colours)
+
+| English letters | মানে |
+|---|---|
+| kaala | কালো |
+| safed | সাদা |
+| laal | লাল |
+| hara | সবুজ |
+| peela | হলুদ |
+| neela | নীল |
+| gulabi | গোলাপি |
+| narangi | কমলা |
+| baingani | বেগুনি |
+| bhoora | বাদামি |
+
+### সংখ্যা (Numbers)
+
+| ১ | ২ | ৩ | ৪ | ৫ | ৬ | ৭ | ৮ | ৯ | ১০ |
+|---|---|---|---|---|---|---|---|---|---|
+| ek | do | teen | chaar | paanch | chhah | saat | aath | nau | das |
+
+| ১১ | ১২ | ১৩ | ১৪ | ১৫ | ১৬ | ১৭ | ১৮ | ১৯ | ২০ |
+|---|---|---|---|---|---|---|---|---|---|
+| gyarah | baarah | terah | chaudah | pandrah | solah | satrah | athaarah | unnis | bees |
+
+| ৩০ | ৪০ | ৫০ | ৬০ | ৭০ | ৮০ | ৯০ | ১০০ | ১,০০০ | ১,০০,০০০ |
+|---|---|---|---|---|---|---|---|---|---|
+| tees | chaalis | pachaas | saath | sattar | assi | nabbe | sau | hazaar | lakh |
+
+| English letters | মানে |
+|---|---|
+| pehla | প্রথম |
+| doosra | দ্বিতীয় |
+| teesra | তৃতীয় |
+| chautha | চতুর্থ |
+
+### সপ্তাহের দিন (Weekdays)
+
+| English letters | মানে |
+|---|---|
+| somvaar | সোমবার |
+| mangalvaar | মঙ্গলবার |
+| budhvaar | বুধবার |
+| guruvaar | বৃহস্পতিবার |
+| shukravaar | শুক্রবার |
+| shanivaar | শনিবার |
+| ravivaar / itvaar | রবিবার |
+
+### মাস (Months)
+
+| English letters | মানে |
+|---|---|
+| january | জানুয়ারি |
+| february | ফেব্রুয়ারি |
+| march | মার্চ |
+| april | এপ্রিল |
+| may | মে |
+| june | জুন |
+| july | জুলাই |
+| august | আগস্ট |
+| september | সেপ্টেম্বর |
+| october | অক্টোবর |
+| november | নভেম্বর |
+| december | ডিসেম্বর |
+
+### সময়ের শব্দ (Time words)
+
+| English letters | মানে |
+|---|---|
+| aaj | আজ |
+| kal | কাল (আগামীকাল / গতকাল) |
+| parson | পরশু |
+| abhi | এখন |
+| pehle | আগে |
+| baad mein | পরে |
+| subah | সকাল |
+| dopahar | দুপুর |
+| shaam | সন্ধ্যা |
+| raat | রাত |
+| aadhi raat | মধ্যরাত |
+| hafta | সপ্তাহ |
+| mahina | মাস |
+| saal | বছর |
+| ghanta | ঘণ্টা |
+| minute | মিনিট |
 
 ---
 
@@ -183,33 +430,16 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 
 ---
 
-## সংখ্যা
-
-| ১ | ২ | ৩ | ৪ | ৫ | ৬ | ৭ | ৮ | ৯ | ১০ |
-|---|---|---|---|---|---|---|---|---|---|
-| ek | do | teen | chaar | paanch | chhah | saat | aath | nau | das |
-
-| ১১ | ১২ | ১৩ | ১৪ | ১৫ | ২০ | ৩০ | ৪০ | ৫০ | ৬০ |
-|---|---|---|---|---|---|---|---|---|---|
-| gyarah | baarah | terah | chaudah | pandrah | bees | tees | chaalis | pachaas | saath |
-
-| ৭০ | ৮০ | ৯০ | ১০০ | ১০০০ |
-|---|---|---|---|---|
-| sattar | assi | nabbe | sau | hazaar |
-
-## সময় ও দিন
+## ঘড়ি (Clock phrases)
 
 | English letters | মানে |
 |---|---|
 | abhi kitne baje hain? | এখন কয়টা বাজে? |
 | ek baja hai | একটা বাজে |
+| do baje hain | দুইটা বাজে |
 | subah ke saat baje | সকাল সাতটা |
 | shaam ke chhah baje | সন্ধ্যা ছয়টা |
 | raat ke nau baje | রাত নয়টা |
-| aaj / kal | আজ / কাল |
-| subah / dopahar / shaam / raat | সকাল / দুপুর / সন্ধ্যা / রাত |
-| somvaar, mangalvaar, budhvaar | সোম, মঙ্গল, বুধ |
-| guruvaar, shukravaar, shanivaar, ravivaar | বৃহস্পতি, শুক্র, শনি, রবি |
 
 ---
 

@@ -4,10 +4,10 @@ Learn Hindi from Bangla by listening. Pronunciation in English letters. No Hindi
 
 👉 **[Hindi-Shikhi-Bangla-Theke_Listening-Book.md](./Hindi-Shikhi-Bangla-Theke_Listening-Book.md)**
 
-- 20 core words
+- Words by category: pronouns, question words, family, body, daily verbs, home and food, places, colours, numbers, weekdays, months, time words
 - 100 everyday sentences
 - 5 dialogues
-- Numbers, time, days
+- Clock phrases
 - Short listening test
 
 | English letters | মানে |
