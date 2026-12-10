@@ -1,17 +1,20 @@
-# শুনে শুনে হিন্দি শিখি
+# বাংলা থেকে হিন্দি শিখি
 
-Learn Hindi from Bangla by listening. Pronunciation in English letters. No Hindi script.
+বাংলা জানা শিক্ষার্থীদের জন্য ব্যবহারিক হিন্দি শেখার বই। হিন্দি শব্দ ও বাক্য ইংরেজি অক্ষরে লেখা, পাশে বাংলা অর্থ ও সহজ ব্যাখ্যা রয়েছে। দেবনাগরী হরফ বা অডিওর প্রয়োজন নেই।
 
-👉 **[Hindi-Shikhi-Bangla-Theke_Listening-Book.md](./Hindi-Shikhi-Bangla-Theke_Listening-Book.md)**
+👉 **[হিন্দি শেখার বই](./Hindi-Shikhi-Bangla-Theke_Listening-Book.md)**
 
-- Words by category: pronouns, question words, family, body, daily verbs, home and food, places, colours, numbers, weekdays, months, time words
-- 100 everyday sentences
-- 5 dialogues
-- Clock phrases
-- Short listening test
+বইয়ে রয়েছে:
+- বাংলা ও হিন্দির পরিচিত বাক্য গঠনের তুলনা
+- হিন্দির প্রয়োজনীয় ব্যাকরণ: লিঙ্গ অনুযায়ী ক্রিয়ার রূপ, সহায়ক শব্দ, না-বোধক বাক্য, সম্পর্কসূচক শব্দ ও সম্মানসূচক কথা
+- বিষয়ভিত্তিক শব্দভান্ডার
+- ১০০টি দৈনন্দিন বাক্য
+- ৫টি ব্যবহারিক সংলাপ
+- সময় ও ঘড়ির বাক্য
+- পড়া ও বলার অনুশীলন
 
-| English letters | মানে |
+| Romanized Hindi | বাংলা অর্থ |
 |---|---|
-| main bazaar ja rahi hoon | আমি বাজারে যাচ্ছি |
+| main bazaar ja raha / rahi hoon | আমি বাজারে যাচ্ছি |
 | mujhe paani chahiye | আমার পানি চাই |
 | aap kaise hain? | আপনি কেমন আছেন? |
