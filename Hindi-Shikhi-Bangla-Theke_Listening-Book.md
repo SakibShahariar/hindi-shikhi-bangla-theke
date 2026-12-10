@@ -93,7 +93,207 @@
 
 ---
 
-## শব্দ — বিষয় অনুযায়ী
+## উচ্চারণ ও Roman spelling-এর নিয়ম
+
+এই বইয়ে সহজ Roman Hindi ব্যবহার করা হয়েছে—এটি একাডেমিক transliteration নয়। একই শব্দ যেন সব জায়গায় একইভাবে লেখা হয়, তাই নিচের নিয়ম মানুন।
+
+| Roman spelling | কীভাবে বলবেন |
+|---|---|
+| aa | লম্বা আ: paani, khaana |
+| ee / ii | লম্বা ঈ: theek, cheeni |
+| oo / uu | লম্বা ঊ: doodh, door |
+| e | এ: mera, der |
+| ai | অনেক শব্দে অ্যায়/এ-র কাছাকাছি; main ও hain-এ নাসিক্য এ-ধ্বনি |
+| kh, gh | খ, ঘ—শ্বাসসহ উচ্চারণ |
+| chh | ছ—শ্বাসসহ; ch-এর চ-এর মতো নয় |
+| th, dh | ত/দ-এর পরে হালকা শ্বাস; ইংরেজি think-এর 'th' নয় |
+| ph, bh | প/ব-এর পরে শ্বাস; সবসময় ইংরেজি f নয় |
+| r | জিহ্বার দ্রুত টোকা; ইংরেজি r-এর মতো টেনে নয় |
+| ~ (ব্যাখ্যায়) | নাক দিয়ে ধ্বনি বের হবে; যেমন main, hain, hoon |
+
+**কয়েকটি গুরুত্বপূর্ণ উচ্চারণ:**
+- main-এর ai ইংরেজি main (মেইন) নয়; নাক দিয়ে বলা এ-ধ্বনির কাছাকাছি।
+- hain-এও একই নাসিক্য এ-ধ্বনি।
+- hoon-এর শেষের ধ্বনি নাসিক্য; শুধু ইংরেজি oon বললেই পুরোটা হয় না।
+- doodh-এ dh হলো শ্বাসযুক্ত দ, ইংরেজি th নয়।
+- ladka, rasta, padhna-র d/t কিছু ক্ষেত্রে জিহ্বা পেছনে মুড়িয়ে বলা হয়। বাংলা ড/ট-এর কাছাকাছি; সাধারণ ইংরেজি d/t নয়।
+- হিন্দিতে লেখা প্রতিটি a আলাদা করে উচ্চারণ করতে হয় না। যেমন namaste-এর মাঝের স্বর খুব হালকা; padhna-তে dh-এর আগে আলাদা পূর্ণ a ঢুকিয়ে বলবেন না।
+
+Roman spelling দেখে উচ্চারণ শেখার সময় বাংলা উচ্চারণ-ইঙ্গিতকে অগ্রাধিকার দিন। অঞ্চলভেদে কথ্য উচ্চারণে সামান্য পার্থক্য থাকতে পারে।
+
+---
+
+## ধাপে ধাপে শেখা
+
+প্রতিটি পাঠে আগে উদাহরণ পড়ুন, তারপর না দেখে বলুন। উত্তরগুলো বইয়ের শেষে দেওয়া আছে।
+
+### পাঠ ১ — নিজের পরিচয়
+
+**শব্দ:** main — আমি; aap — আপনি; naam — নাম; mera — আমার; Bangladesh — বাংলাদেশ।
+
+| Hindi (Roman) | বাংলা |
+|---|---|
+| namaste! | নমস্কার! |
+| mera naam ... hai. | আমার নাম ... |
+| aapka naam kya hai? | আপনার নাম কী? |
+| main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি। |
+| aap kahaan se hain? | আপনি কোথা থেকে এসেছেন? |
+
+**মনে রাখুন:** kya দিয়ে কী জানতে চান, আর kahaan দিয়ে জায়গা জানতে চান।
+
+**অনুশীলন:** নিজের নাম বসিয়ে বলুন। এরপর জিজ্ঞেস করুন, “আপনার নাম কী?”
+
+### পাঠ ২ — তুমি, আপনি ও সে
+
+| Hindi (Roman) | বাংলা |
+|---|---|
+| main | আমি |
+| tum | তুমি |
+| aap | আপনি |
+| woh | সে / ও |
+| hum | আমরা |
+| yeh | এই / এটি |
+
+উদাহরণ:
+- tum kaise ho? — তুমি কেমন আছ?
+- aap kaise hain? — আপনি কেমন আছেন?
+- woh mera dost hai. — সে আমার বন্ধু।
+- yeh mera ghar hai. — এটি আমার বাড়ি।
+
+**মনে রাখুন:** aap সম্মানসূচক; এর সঙ্গে hain ও সম্মানসূচক ক্রিয়া ব্যবহার হয়।
+
+### পাঠ ৩ — প্রশ্ন করা
+
+| Hindi | বাংলা |
+|---|---|
+| kya? | কী? |
+| kaun? | কে? |
+| kahaan? | কোথায়? |
+| kab? | কখন? |
+| kyun? | কেন? |
+| kaise? | কীভাবে / কেমন? |
+| kitna? | কত? |
+| kiska? | কার? |
+
+উদাহরণ:
+- aap kahaan hain? — আপনি কোথায়?
+- yeh kya hai? — এটা কী?
+- aap kab aayenge? — আপনি কখন আসবেন?
+- yeh kiska hai? — এটা কার?
+
+### পাঠ ৪ — চাওয়া ও প্রয়োজন
+
+| Hindi | বাংলা |
+|---|---|
+| mujhe paani chahiye. | আমার পানি চাই। |
+| mujhe khaana chahiye. | আমার খাবার চাই। |
+| mujhe madad chahiye. | আমার সাহায্য দরকার। |
+| mujhe yeh pasand hai. | আমার এটা পছন্দ। |
+| mujhe yeh nahin chahiye. | আমার এটা চাই না। |
+
+**মনে রাখুন:** mujhe ... chahiye দিয়ে নিজের প্রয়োজন বা চাওয়া বোঝান।
+
+### পাঠ ৫ — না বলা
+
+| Hindi | বাংলা |
+|---|---|
+| mujhe nahin pata. | আমি জানি না। |
+| main nahin jaanta / jaanti. | আমি জানি না। |
+| mujhe Hindi nahin aati. | আমি হিন্দি জানি না। |
+| yahaan mat aao. | এখানে এসো না। |
+| fikr mat karo. | চিন্তা কোরো না। |
+
+**মনে রাখুন:** সাধারণ অস্বীকৃতিতে nahin; কাউকে কিছু করতে নিষেধ করলে mat।
+
+### পাঠ ৬ — এখন কী হচ্ছে?
+
+| Hindi | বাংলা |
+|---|---|
+| main kha raha / rahi hoon. | আমি খাচ্ছি। |
+| main ja raha / rahi hoon. | আমি যাচ্ছি। |
+| woh so raha / rahi hai. | সে ঘুমাচ্ছে। |
+| aap kya kar rahe / rahi hain? | আপনি কী করছেন? |
+| baarish ho rahi hai. | বৃষ্টি হচ্ছে। |
+
+**মনে রাখুন:** পুরুষ বক্তার ক্ষেত্রে raha, নারী বক্তার ক্ষেত্রে rahi। aap-এর ক্ষেত্রেও যার সঙ্গে কথা বলছেন তার লিঙ্গ অনুযায়ী rahe/rahi বেছে নিন।
+
+### পাঠ ৭ — জায়গা ও দিক
+
+| Hindi | বাংলা |
+|---|---|
+| ghar mein | বাড়ির মধ্যে |
+| ghar par | বাড়িতে |
+| bazaar se | বাজার থেকে |
+| mez par | টেবিলের উপর |
+| yahaan tak | এখানে পর্যন্ত |
+| seedhe jaaiye. | সোজা যান। |
+| daayen taraf jaaiye. | ডান দিকে যান। |
+| baayen taraf jaaiye. | বাঁ দিকে যান। |
+
+### পাঠ ৮ — অতীত ও ভবিষ্যৎ
+
+| Hindi | বাংলা |
+|---|---|
+| main kal aaya / aayi. | আমি গতকাল এসেছিলাম। |
+| main ghar gaya / gayi. | আমি বাড়ি গিয়েছিলাম। |
+| main kal aaunga / aaungi. | আমি আগামীকাল আসব। |
+| woh baad mein aayega / aayegi. | সে পরে আসবে। |
+
+**মনে রাখুন:** kal গতকালও হতে পারে, আগামীকালও হতে পারে। বাক্যের প্রসঙ্গ দেখে বুঝতে হবে।
+
+### পাঠ ৯ — অনুরোধ ও ভদ্রভাবে কথা
+
+| সাধারণভাবে | ভদ্রভাবে | বাংলা |
+|---|---|---|
+| baitho | baithiye | বসো / বসুন |
+| bolo | boliye | বলো / বলুন |
+| dekho | dekhiye | দেখো / দেখুন |
+| karo | kijiye | করো / করুন |
+| do | dijiye | দাও / দিন |
+
+উদাহরণ:
+- dheere boliye. — ধীরে বলুন।
+- paani dijiye. — পানি দিন।
+- thoda rukiye. — একটু অপেক্ষা করুন।
+
+### পাঠ ১০ — বাজারে ও বাইরে
+
+| Hindi | বাংলা |
+|---|---|
+| yeh kitne ka hai? | এটা কত দামের? |
+| bahut mehenga hai. | খুব দামি। |
+| thoda kam kar dijiye. | একটু কম করে দিন। |
+| ek kilo dijiye. | এক কিলো দিন। |
+| station kahaan hai? | স্টেশন কোথায়? |
+| kitna kiraaya hai? | ভাড়া কত? |
+
+### পাঠ ১১ — শরীর খারাপ হলে
+
+| Hindi | বাংলা |
+|---|---|
+| mujhe bukhaar hai. | আমার জ্বর হয়েছে। |
+| mere sir mein dard hai. | আমার মাথায় ব্যথা। |
+| mujhe khaansi hai. | আমার কাশি হয়েছে। |
+| doctor kahaan hai? | ডাক্তার কোথায়? |
+| mujhe madad chahiye. | আমার সাহায্য দরকার। |
+
+### পাঠ ১২ — ছোট কথোপকথন
+
+**পরিচয়**
+- A: namaste! aapka naam kya hai?
+- B: mera naam ... hai. aapka?
+- A: mera naam ... hai. aap kaise hain?
+- B: main theek hoon, dhanyavaad.
+
+**দোকানে**
+- A: namaste, kya chahiye?
+- B: mujhe ek kilo aalu dijiye.
+- A: aur kuch?
+- B: nahin, bas. kitne paise hue?
+
+---
+
+## শব্দভান্ডার — বিষয় অনুযায়ী
 
 ### সর্বনাম (Pronouns)
 
@@ -331,18 +531,18 @@
 
 | English letters | মানে |
 |---|---|
-| january | জানুয়ারি |
-| february | ফেব্রুয়ারি |
-| march | মার্চ |
-| april | এপ্রিল |
-| may | মে |
-| june | জুন |
-| july | জুলাই |
-| august | আগস্ট |
-| september | সেপ্টেম্বর |
-| october | অক্টোবর |
-| november | নভেম্বর |
-| december | ডিসেম্বর |
+| janvari | জানুয়ারি |
+| farvari | ফেব্রুয়ারি |
+| maarch | মার্চ |
+| aprail | এপ্রিল |
+| mai | মে |
+| joon | জুন |
+| julai | জুলাই |
+| agast | আগস্ট |
+| sitambar | সেপ্টেম্বর |
+| aktoobar | অক্টোবর |
+| navambar | নভেম্বর |
+| disambar | ডিসেম্বর |
 
 ### সময়ের শব্দ (Time words)
 
@@ -367,7 +567,7 @@
 
 ---
 
-## ১০০টি বাক্য
+## অতিরিক্ত বাক্যভান্ডার — ১০০টি বাক্য
 
 | # | English letters | মানে |
 |---|---|---|
@@ -390,7 +590,7 @@
 | 17 | khaana taiyaar hai. | খাবার তৈরি. |
 | 18 | baithiye. | বসুন. |
 | 19 | paani dijiye. | পানি দিন. |
-| 20 | thoda rukiye. | একটু দাঁড়ান. |
+| 20 | thoda rukiye. | একটু অপেক্ষা করুন. |
 | 21 | jaldi kijiye. | তাড়াতাড়ি করুন. |
 | 22 | main ghar ja raha / rahi hoon. | আমি বাড়ি যাচ্ছি. |
 | 23 | khaana kha liya? | খেয়েছেন? |
@@ -408,7 +608,7 @@
 | 35 | subah ho gayi hai. | সকাল হয়ে গেছে. |
 | 36 | yeh kitne ka hai? | এটা কত? |
 | 37 | yeh bahut mehenga hai. | এটা খুব দামি. |
-| 38 | thoda kam kijiye. | একটু কম করুন. |
+| 38 | thoda kam kar dijiye. | একটু কম করে দিন. |
 | 39 | mujhe yeh chahiye. | আমার এটা চাই. |
 | 40 | mujhe woh bhi chahiye. | আমার ওটাও চাই. |
 | 41 | sabzi taaza hai? | সবজি টাটকা তো? |
@@ -439,7 +639,7 @@
 | 66 | khaana khaane ke baad. | খাবার পরে. |
 | 67 | khaana khaane se pehle. | খাবার আগে. |
 | 68 | mujhe dar lag raha hai. | আমার ভয় লাগছে. |
-| 69 | aap theek ho jaayengi. | আপনি ভালো হয়ে যাবেন. |
+| 69 | aap theek ho jaayenge / jaayengi. | আপনি ভালো হয়ে যাবেন. |
 | 70 | apna dhyaan rakhiye. | নিজের খেয়াল রাখুন. |
 | 71 | mujhe yeh pasand hai. | আমার এটা পছন্দ. |
 | 72 | mujhe yeh pasand nahin hai. | আমার এটা পছন্দ নয়. |
@@ -450,7 +650,7 @@
 | 77 | aap kab aayenge? | আপনি কখন আসবেন? |
 | 78 | main baad mein aaunga / aaungi. | আমি পরে আসব. |
 | 79 | kal main aaunga / aaungi. | কাল আমি আসব. |
-| 80 | aap kahaan ja rahi hain? | আপনি কোথায় যাচ্ছেন? |
+| 80 | aap kahaan ja rahe / rahi hain? | আপনি কোথায় যাচ্ছেন? |
 | 81 | main bazaar ja raha / rahi hoon. | আমি বাজারে যাচ্ছি. |
 | 82 | yeh mera ghar hai. | এটি আমার বাড়ি. |
 | 83 | yeh kiska hai? | এটি কার? |
@@ -459,7 +659,7 @@
 | 86 | zaroor! | অবশ্যই! |
 | 87 | bilkul sahi! | একদম ঠিক! |
 | 88 | bahut achha! | খুব ভালো! |
-| 89 | shaayad kal aaye. | হয়তো কাল আসবে. |
+| 89 | shaayad woh kal aayega / aayegi. | হয়তো সে কাল আসবে. |
 | 90 | apna khayaal rakhiye. | নিজের খেয়াল রাখুন. |
 | 91 | phir milenge. | আবার দেখা হবে. |
 | 92 | alvida. | বিদায়. |
@@ -517,7 +717,7 @@
 
 ---
 
-## ঘড়ি (Clock phrases)
+## ঘড়ি ও সময়ের বাক্য
 
 | English letters | মানে |
 |---|---|
@@ -530,9 +730,9 @@
 
 ---
 
-## অনুশীলন পরীক্ষা
+## অনুশীলন ও উত্তর
 
-**বাক্যগুলো পড়ে অর্থ বলুন:**
+**ক. বাক্যগুলো পড়ে অর্থ বলুন:**
 
 1. aap kahaan se hain?
 2. mujhe paani chahiye.
@@ -540,4 +740,13 @@
 4. main bazaar ja rahi hoon.
 5. mujhe bukhaar hai.
 
-**উত্তর:** 1 আপনি কোথা থেকে এসেছেন? 2 আমার পানি চাই. 3 এটা কত? 4 আমি বাজারে যাচ্ছি. 5 আমার জ্বর আছে.
+**ক-এর উত্তর:** 1 আপনি কোথা থেকে এসেছেন? 2 আমার পানি চাই। 3 এটা কত দামের? 4 আমি বাজারে যাচ্ছি। 5 আমার জ্বর হয়েছে।
+
+**খ. বাংলায় অনুবাদ করুন:**
+1. mujhe madad chahiye.
+2. aap kahaan ja rahe / rahi hain?
+3. yahaan mat aaiye.
+4. main kal aaunga / aaungi.
+5. thoda kam kar dijiye.
+
+**খ-এর উত্তর:** 1 আমার সাহায্য দরকার। 2 আপনি কোথায় যাচ্ছেন? 3 এখানে আসবেন না। 4 আমি আগামীকাল আসব। 5 একটু কম করে দিন।
