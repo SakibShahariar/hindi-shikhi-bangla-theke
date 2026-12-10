@@ -503,7 +503,7 @@
 ### রাস্তা
 
 **মা:** maaf kijiye, station kahaan hai?  
-**লোক:** seedhe jaaiye, phir daayeen or mudiye.  
+**লোক:** seedhe jaaiye, phir daayen taraf mudiye.  
 **মা:** kitni door hai?  
 **লোক:** paanch minute ka rasta hai.  
 **মা:** bahut shukriya!
