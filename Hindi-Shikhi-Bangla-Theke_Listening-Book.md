@@ -1,8 +1,95 @@
-# শুনে শুনে হিন্দি শিখি
+# বাংলা থেকে হিন্দি শিখি
 
-Pronunciation English হরফে. কোনো হিন্দি হরফ নেই.
+এই বইটি বাংলা জানা শিক্ষার্থীদের জন্য ব্যবহারিক হিন্দি শেখার সহজ পাঠ। হিন্দি শব্দ ও বাক্য ইংরেজি অক্ষরে লেখা হয়েছে, পাশে বাংলা অর্থ দেওয়া হয়েছে। দেবনাগরী হরফ ব্যবহার করা হয়নি।
 
-শুনুন. জোরে বলুন. আবার শুনুন.
+প্রতিটি বাক্য প্রথমে বুঝে পড়ুন, তারপর কয়েকবার জোরে বলুন। নিজের দৈনন্দিন জীবনের শব্দ বসিয়ে বাক্যগুলো ব্যবহার করুন।
+
+---
+
+## শুরু করার আগে: বাংলা ও হিন্দির মিল
+
+বাংলা ও হিন্দির অনেক বাক্য গঠনের ধরন কাছাকাছি। তাই একেবারে নতুন ব্যাকরণ মুখস্থ করার দরকার নেই। পরিচিত বাংলা বাক্যের সঙ্গে হিন্দি মিলিয়ে দেখুন।
+
+| বাংলা | হিন্দি | অর্থ |
+|---|---|---|
+| আমি পানি চাই | mujhe paani chahiye | আমার পানি চাই |
+| তুমি কোথায় যাচ্ছ? | tum kahaan ja rahe ho? | তুমি কোথায় যাচ্ছ? |
+| সে বাড়িতে আছে | woh ghar par hai | সে বাড়িতে আছে |
+| আমি জানি না | mujhe nahin pata | আমি জানি না |
+
+কিছু পার্থক্য মনে রাখলেই অনেক বাক্য তৈরি করা যাবে।
+
+### ১. বাক্যের সাধারণ গঠন
+
+বাংলার মতো হিন্দিতেও সাধারণত কর্তা + বাক্যের বাকি অংশ + ক্রিয়া ব্যবহার হয়।
+
+- main ghar jaata hoon. — আমি বাড়ি যাই। (পুরুষ বক্তা)
+- main ghar jaati hoon. — আমি বাড়ি যাই। (নারী বক্তা)
+- woh khaana khaata hai. — সে খাবার খায়। (পুরুষ)
+- woh khaana khaati hai. — সে খাবার খায়। (নারী)
+
+### ২. পুরুষ ও নারীর রূপ
+
+হিন্দিতে অনেক ক্রিয়া ও বিশেষণের রূপ বক্তা বা যার কথা বলা হচ্ছে তার লিঙ্গ অনুযায়ী বদলায়। বাংলায় সাধারণত এভাবে ক্রিয়ার রূপ বদলায় না।
+
+| পুরুষ | নারী | বাংলা অর্থ |
+|---|---|---|
+| main ja raha hoon | main ja rahi hoon | আমি যাচ্ছি |
+| main kha raha hoon | main kha rahi hoon | আমি খাচ্ছি |
+| main aaunga | main aaungi | আমি আসব |
+| main seekh raha hoon | main seekh rahi hoon | আমি শিখছি |
+
+নিজের জন্য বাক্য বলার সময় উপযুক্ত রূপটি বেছে নিন। অন্য কারও কথা বললেও একই নিয়ম প্রযোজ্য।
+
+### ৩. পরিচিত সহায়ক শব্দ
+
+| হিন্দি | বাংলা ব্যবহার |
+|---|---|
+| hoon | আমি ... (যেমন: main theek hoon) |
+| hai | সে/এটা ... / আছে |
+| ho | তুমি ... |
+| hain | আপনি/আপনারা ... |
+| tha | ছিল (পুরুষবাচক) |
+| thi | ছিল (স্ত্রীবাচক) |
+| nahin | না / নয় |
+| mat | নিষেধ: কোরো না |
+| aur | এবং / আর |
+| lekin | কিন্তু |
+| kyunki | কারণ |
+
+উদাহরণ:
+- main taiyaar hoon. — আমি প্রস্তুত।
+- woh ghar par hai. — সে বাড়িতে আছে।
+- aap taiyaar hain? — আপনি প্রস্তুত?
+- mujhe nahin pata. — আমি জানি না।
+- yahaan mat aaiye. — এখানে আসবেন না।
+
+### ৪. কিছু দরকারি সম্পর্কসূচক শব্দ
+
+এগুলো বাংলা 'এ', 'থেকে', 'কে', 'উপর' ইত্যাদির মতো বাক্যে সম্পর্ক বোঝায়।
+
+| হিন্দি | বাংলা অর্থ | উদাহরণ |
+|---|---|---|
+| mein | মধ্যে / -এ | ghar mein — ঘরের মধ্যে |
+| se | থেকে / দিয়ে | Bangladesh se — বাংলাদেশ থেকে |
+| ko | কে / -কে | mujhe paani do — আমাকে পানি দাও |
+| par | উপর / -এ | mez par — টেবিলের উপর |
+| tak | পর্যন্ত | yahaan tak — এখানে পর্যন্ত |
+
+### ৫. সম্মান করে ও সাধারণভাবে বলা
+
+| সাধারণভাবে | সম্মান করে | বাংলা |
+|---|---|---|
+| tum | aap | তুমি / আপনি |
+| baitho | baithiye | বসো / বসুন |
+| bolo | boliye | বলো / বলুন |
+| karo | kijiye | করো / করুন |
+| jao | jaaiye | যাও / যান |
+
+অপরিচিত ব্যক্তি, বয়স্ক মানুষ বা সম্মান দেখাতে চাইলে সাধারণত aap এবং সম্মানসূচক ক্রিয়া ব্যবহার করুন।
+
+---
+
 
 ---
 
@@ -61,7 +148,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | behen | বোন |
 | beta | ছেলে |
 | beti | মেয়ে |
-| dada | বড় ভাই / দাদা |
+| dada | দাদু / পিতামহ |
 | dadi | দাদী |
 | nana | নানা |
 | nani | নানী |
@@ -105,7 +192,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | pair | পা |
 | ghutna | হাঁটু |
 | pet | পেট |
-| dil | মন / হার্ট |
+| dil | হৃদয় / মন (প্রসঙ্গ অনুযায়ী) |
 
 ### প্রতিদিনের কাজ (Daily verbs)
 
@@ -292,7 +379,7 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 6 | aap kahaan se hain? | আপনি কোথা থেকে এসেছেন? |
 | 7 | main Bangladesh se hoon. | আমি বাংলাদেশ থেকে এসেছি. |
 | 8 | mujhe Hindi nahin aati. | আমি হিন্দি জানি না. |
-| 9 | main Hindi seekh rahi hoon. | আমি হিন্দি শিখছি. |
+| 9 | main Hindi seekh raha / rahi hoon. | আমি হিন্দি শিখছি. |
 | 10 | dheere boliye. | ধীরে বলুন. |
 | 11 | phir se boliye. | আবার বলুন. |
 | 12 | mujhe samajh nahin aaya. | আমি বুঝিনি. |
@@ -302,12 +389,12 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 16 | chai banao. | চা বানাও. |
 | 17 | khaana taiyaar hai. | খাবার তৈরি. |
 | 18 | baithiye. | বসুন. |
-| 19 | paani deejiye. | পানি দিন. |
+| 19 | paani dijiye. | পানি দিন. |
 | 20 | thoda rukiye. | একটু দাঁড়ান. |
-| 21 | jaldi keejiye. | তাড়াতাড়ি করুন. |
-| 22 | main ghar ja rahi hoon. | আমি বাড়ি যাচ্ছি. |
+| 21 | jaldi kijiye. | তাড়াতাড়ি করুন. |
+| 22 | main ghar ja raha / rahi hoon. | আমি বাড়ি যাচ্ছি. |
 | 23 | khaana kha liya? | খেয়েছেন? |
-| 24 | main kha rahi hoon. | আমি খাচ্ছি. |
+| 24 | main kha raha / rahi hoon. | আমি খাচ্ছি. |
 | 25 | mujhe bhookh lagi hai. | আমার খিদে পেয়েছে. |
 | 26 | mujhe pyaas lagi hai. | আমার তৃষ্ণা পেয়েছে. |
 | 27 | mujhe neend aa rahi hai. | আমার ঘুম পাচ্ছে. |
@@ -315,29 +402,29 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 29 | maa kahaan hai? | মা কোথায়? |
 | 30 | pitaji aa gaye. | বাবা এসে গেছেন. |
 | 31 | darwaaza kholiye. | দরজা খুলুন. |
-| 32 | darwaaza band keejiye. | দরজা বন্ধ করুন. |
+| 32 | darwaaza band kijiye. | দরজা বন্ধ করুন. |
 | 33 | TV band karo. | টিভি বন্ধ করো. |
 | 34 | phone baj raha hai. | ফোন বাজছে. |
 | 35 | subah ho gayi hai. | সকাল হয়ে গেছে. |
 | 36 | yeh kitne ka hai? | এটা কত? |
 | 37 | yeh bahut mehenga hai. | এটা খুব দামি. |
-| 38 | thoda kam keejiye. | একটু কম করুন. |
+| 38 | thoda kam kijiye. | একটু কম করুন. |
 | 39 | mujhe yeh chahiye. | আমার এটা চাই. |
 | 40 | mujhe woh bhi chahiye. | আমার ওটাও চাই. |
 | 41 | sabzi taaza hai? | সবজি টাটকা তো? |
-| 42 | ek kilo deejiye. | এক কিলো দিন. |
+| 42 | ek kilo dijiye. | এক কিলো দিন. |
 | 43 | bazaar kahaan hai? | বাজার কোথায়? |
 | 44 | station kahaan hai? | স্টেশন কোথায়? |
-| 45 | main rasta bhool gayi. | আমি রাস্তা ভুলে গেছি. |
-| 46 | daayeen or jaaiye. | ডান দিকে যান. |
-| 47 | baayeen or jaaiye. | বাঁ দিকে যান. |
+| 45 | main rasta bhool gaya / gayi. | আমি রাস্তা ভুলে গেছি. |
+| 46 | daayen taraf jaaiye. | ডান দিকে যান. |
+| 47 | baayen taraf jaaiye. | বাঁ দিকে যান. |
 | 48 | seedhe jaaiye. | সোজা যান. |
 | 49 | yahaan rukiye. | এখানে থামুন. |
 | 50 | kitna kiraaya hai? | ভাড়া কত? |
-| 51 | paise taiyaar hain. | টাকা তৈরি আছে. |
+| 51 | paise taiyaar rakhiye. | টাকাটা প্রস্তুত রাখুন. |
 | 52 | bahut shukriya. | অনেক ধন্যবাদ. |
 | 53 | bas, itna hi. | ব্যস, এটুকুই. |
-| 54 | bill deejiye. | বিল দিন. |
+| 54 | bill dijiye. | বিল দিন. |
 | 55 | theek hai, phir milenge. | ঠিক আছে, আবার দেখা হবে. |
 | 56 | mujhe bukhaar hai. | আমার জ্বর আছে. |
 | 57 | sir mein dard hai. | মাথায় ব্যথা আছে. |
@@ -346,8 +433,8 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 60 | zukaam hua hai. | সর্দি হয়েছে. |
 | 61 | mujhe chakkar aa raha hai. | আমার মাথা ঘুরছে. |
 | 62 | doctor kahaan hai? | ডাক্তার কোথায়? |
-| 63 | dawai deejiye. | ওষুধ দিন. |
-| 64 | aaraam keejiye. | বিশ্রাম করুন. |
+| 63 | dawai dijiye. | ওষুধ দিন. |
+| 64 | aaraam kijiye. | বিশ্রাম করুন. |
 | 65 | din mein do baar. | দিনে দুইবার. |
 | 66 | khaana khaane ke baad. | খাবার পরে. |
 | 67 | khaana khaane se pehle. | খাবার আগে. |
@@ -358,13 +445,13 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 | 72 | mujhe yeh pasand nahin hai. | আমার এটা পছন্দ নয়. |
 | 73 | mujhe nahin pata. | আমি জানি না. |
 | 74 | mujhe pata hai. | আমি জানি. |
-| 75 | maaf keejiye. | ক্ষমা করুন. |
+| 75 | maaf kijiye. | ক্ষমা করুন. |
 | 76 | koi baat nahin. | কোনো ব্যাপার না. |
 | 77 | aap kab aayenge? | আপনি কখন আসবেন? |
-| 78 | main baad mein aaungi. | আমি পরে আসব. |
-| 79 | kal main aaungi. | কাল আমি আসব. |
+| 78 | main baad mein aaunga / aaungi. | আমি পরে আসব. |
+| 79 | kal main aaunga / aaungi. | কাল আমি আসব. |
 | 80 | aap kahaan ja rahi hain? | আপনি কোথায় যাচ্ছেন? |
-| 81 | main bazaar ja rahi hoon. | আমি বাজারে যাচ্ছি. |
+| 81 | main bazaar ja raha / rahi hoon. | আমি বাজারে যাচ্ছি. |
 | 82 | yeh mera ghar hai. | এটি আমার বাড়ি. |
 | 83 | yeh kiska hai? | এটি কার? |
 | 84 | yeh aapka hai. | এটি আপনার. |
@@ -401,9 +488,9 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 **দোকানদার:** namaste maaji, kya chahiye?  
 **মা:** mujhe sabzi chahiye. Aalu taaza hai?  
 **দোকানদার:** haan, bilkul taaza hai. Kitna doon?  
-**মা:** ek kilo deejiye. Aur yeh kitne ka hai?  
+**মা:** ek kilo dijiye. Aur yeh kitne ka hai?  
 **দোকানদার:** yeh sau rupaye ka hai.  
-**মা:** thoda kam keejiye na.
+**মা:** thoda kam kijiye na.
 
 ### ডাক্তার
 
@@ -411,11 +498,11 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 **মা:** mujhe do din se bukhaar hai. Sir mein dard hai.  
 **ডাক্তার:** khaansi bhi hai?  
 **মা:** haan, thodi khaansi hai.  
-**ডাক্তার:** yeh dawai din mein do baar leejiye. Khaana khaane ke baad. Aaraam keejiye.
+**ডাক্তার:** yeh dawai din mein do baar lijiye. Khaana khaane ke baad. Aaraam kijiye.
 
 ### রাস্তা
 
-**মা:** maaf keejiye, station kahaan hai?  
+**মা:** maaf kijiye, station kahaan hai?  
 **লোক:** seedhe jaaiye, phir daayeen or mudiye.  
 **মা:** kitni door hai?  
 **লোক:** paanch minute ka rasta hai.  
@@ -443,9 +530,9 @@ Pronunciation English হরফে. কোনো হিন্দি হরফ �
 
 ---
 
-## পরীক্ষা
+## অনুশীলন পরীক্ষা
 
-**শুনে অর্থ বলুন:**
+**বাক্যগুলো পড়ে অর্থ বলুন:**
 
 1. aap kahaan se hain?
 2. mujhe paani chahiye.
