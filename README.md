@@ -1,6 +1,6 @@
 # শুনে শুনে হিন্দি শিখি — শুধু শোনার বই
 
-Learn Hindi from Bangla by **listening** — no Hindi script, no reading, no spelling.
+Learn Hindi from Bangla by **listening** — no Hindi script, no reading, no spelling. Pronunciation is shown in **English letters**.
 
 A beginner-friendly Markdown book for Bangla speakers (made for my mom) who want to understand spoken Hindi wherever they hear it: people talking, TV serials and movies (just one example), songs, radio, videos, phone calls, the bazaar, the doctor.
 
@@ -8,20 +8,20 @@ A beginner-friendly Markdown book for Bangla speakers (made for my mom) who want
 
 👉 **[Hindi-Shikhi-Bangla-Theke_Listening-Book.md](./Hindi-Shikhi-Bangla-Theke_Listening-Book.md)**
 
-There are **no Hindi characters in the book at all.** Every Hindi line is written only in Bangla pronunciation, so she can recognize it when she hears it:
+There are **no Hindi characters in the book at all.** Every Hindi line is written in English letters (Roman pronunciation), so she can recognize it when she hears it:
 
-| You will hear | Meaning |
+| You will hear (English letters) | Meaning |
 |---|---|
-| ম্যায়ঁ বাজার যা রহী হুঁ | আমি বাজারে যাচ্ছি |
-| মুঝে পানি চাহিয়ে | আমার পানি চাই |
-| আপ ক্যায়সে হ্যায়ঁ? | আপনি কেমন আছেন? |
+| main bazaar ja rahi hoon | আমি বাজারে যাচ্ছি |
+| mujhe paani chahiye | আমার পানি চাই |
+| aap kaise hain? | আপনি কেমন আছেন? |
 
 ## What's inside
 
 - Where to listen: conversation, serials/movies, songs, radio, videos, phone — movies are only one example, not the whole method
 - The 3-step listening habit: listen → catch familiar words → pause and repeat out loud
 - The 20 words you hear again and again in spoken Hindi
-- 100 everyday sentences, only in Bangla pronunciation
+- 100 everyday sentences, pronunciation in English letters
 - 5 real-life dialogues: home, bazaar, doctor, asking directions, a son coming home
 - Numbers, time, and days recognized by ear
 - Learning from songs and radio
