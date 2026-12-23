@@ -90,9 +90,6 @@
 
 ---
 
-
----
-
 ## উচ্চারণ ও Roman spelling-এর নিয়ম
 
 এই বইয়ে সহজ Roman Hindi ব্যবহার করা হয়েছে—এটি একাডেমিক transliteration নয়। একই শব্দ যেন সব জায়গায় একইভাবে লেখা হয়, তাই নিচের নিয়ম মানুন।
@@ -703,7 +700,7 @@ Roman spelling দেখে উচ্চারণ শেখার সময় ব�
 
 **দোকানদার:** namaste maaji, kya chahiye?  
 **মা:** mujhe sabzi chahiye. Aalu taaze hain?  
-**দোকানদার:** haan, bilkul taaza hai. Kitna doon?  
+**দোকানদার:** haan, bilkul taaze hain. Kitna doon?  
 **মা:** ek kilo dijiye. Aur yeh kitne ka hai?  
 **দোকানদার:** yeh sau rupaye ka hai.  
 **মা:** thoda kam kijiye na.
