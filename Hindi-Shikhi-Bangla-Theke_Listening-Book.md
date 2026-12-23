@@ -228,7 +228,7 @@
 | kyun? | ক্যুঁ? | ক্যুঁ? |
 | kaise? | ক্যায়সে? | কৈসএ? |
 | kaisa / kaisi? | কৈস / ক্যায়সি? | কৈসঅ / কৈসই? |
-| kitna / kitni? | কিতনা / কিত্নি? | কইতনঅ / কইতনই? |
+| kitna / kitni? | কিতনা / কিতনি? | কইতনঅ / কইতনই? |
 | kiska / kiski? | কিসকা / কিস্কি? | কইসকঅ / কইসকই? |
 | kidhar? | কিধর? | কইধঅর? |
 | arey! | অরেয়! | অরএয়! |
@@ -396,15 +396,12 @@
 ### সংখ্যা (Numbers)
 
 | ১ | ২ | ৩ | ৪ | ৫ | ৬ | ৭ | ৮ | ৯ | ১০ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ek | do | teen | chaar | paanch | chhah (কথ্য chhe) | saat | aath | nau | das |
 
 | ১১ | ১২ | ১৩ | ১৪ | ১৫ | ১৬ | ১৭ | ১৮ | ১৯ | ২০ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | gyarah | baarah | terah | chaudah | pandrah | solah | satrah | athaarah | unnees | bees |
 
 | ৩০ | ৪০ | ৫০ | ৬০ | ৭০ | ৮০ | ৯০ | ১০০ | ১,০০০ | ১,০০,০০০ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | tees | chaalees | pachaas | saath | sattar | assi | nabbe | sau | hazaar | lakh |
 
 | English letters | বাংলা উচ্চারণ | মানে |
@@ -577,38 +574,62 @@
 
 ### বাড়ি
 
-**মা:** utho, subah ho gayi hai.
-**ছেলে:** mujhe thoda sone do, maa.
-**মা:** nahin, jaldi utho. Chai banao, khaana taiyaar hai.
-**ছেলে:** achha maa, aa raha hoon.
+**মা:** utho, subah ho gayi hai.  
+উচ্চারণ: উঠো, সুবহ হো গয়ি হ্যায়.
+**ছেলে:** mujhe thoda sone do, maa.  
+উচ্চারণ: মুঝে থোড়া সোনে দো, মা.
+**মা:** nahin, jaldi utho. Chai banao, khaana taiyaar hai.  
+উচ্চারণ: নহীঁ, জলদি উঠো. চৈ বনাও, খানা তৈয়ার হ্যায়.
+**ছেলে:** achha maa, aa raha hoon.  
+উচ্চারণ: অচ্ছা মা, আ রহা হুঁ.
 ### বাজার
 
-**দোকানদার:** namaste maaji, kya chahiye?
-**মা:** mujhe sabzi chahiye. Aalu taaze hain?
-**দোকানদার:** haan, bilkul taaze hain. Kitna doon?
-**মা:** ek kilo dijiye. Aur yeh kitne ka hai?
-**দোকানদার:** yeh sau rupaye ka hai.
-**মা:** thoda kam kijiye na.
+**দোকানদার:** namaste maaji, kya chahiye?  
+উচ্চারণ: নমস্তে মাজি, ক্যা চাহিয়ে?
+**মা:** mujhe sabzi chahiye. Aalu taaze hain?  
+উচ্চারণ: মুঝে সবজি চাহিয়ে. আলু তাজে হ্যাঁ?
+**দোকানদার:** haan, bilkul taaze hain. Kitna doon?  
+উচ্চারণ: হাঁ, বিলকুল তাজে হ্যাঁ. কিতনা দূন?
+**মা:** ek kilo dijiye. Aur yeh kitne ka hai?  
+উচ্চারণ: এক কিলো দিজিয়ে. ঔর ইয়ে কিতনে ক হ্যায়?
+**দোকানদার:** yeh sau rupaye ka hai.  
+উচ্চারণ: ইয়ে সৌ রুপয়ে ক হ্যায়.
+**মা:** thoda kam kijiye na.  
+উচ্চারণ: থোড়া কম কিজিয়ে ন.
 ### ডাক্তার
 
-**ডাক্তার:** aaiye, baithiye. Kya hua aapko?
-**মা:** mujhe do din se bukhaar hai. Sir mein dard hai.
-**ডাক্তার:** khaansi bhi hai?
-**মা:** haan, thodi khaansi hai.
-**ডাক্তার:** yeh dawai din mein do baar lijiye. Khaana khaane ke baad. Aaraam kijiye.
+**ডাক্তার:** aaiye, baithiye. Kya hua aapko?  
+উচ্চারণ: আইয়ে, বৈঠিয়ে. ক্যা হুঅ আপকো?
+**মা:** mujhe do din se bukhaar hai. Sir mein dard hai.  
+উচ্চারণ: মুঝে দো দিন সে বুখার হ্যায়. সির মেঁ দর্দ হ্যায়.
+**ডাক্তার:** khaansi bhi hai?  
+উচ্চারণ: খাঁসি ভি হ্যায়?
+**মা:** haan, thodi khaansi hai.  
+উচ্চারণ: হাঁ, থোদি খাঁসি হ্যায়.
+**ডাক্তার:** yeh dawai din mein do baar lijiye. Khaana khaane ke baad. Aaraam kijiye.  
+উচ্চারণ: ইয়ে দওয়াই দিন মেঁ দো বার লিজিয়ে. খানা খানে কে বাদ. আরাম কিজিয়ে.
 ### রাস্তা
 
-**মা:** maaf kijiye, station kahaan hai?
-**লোক:** seedhe jaaiye, phir daayen taraf mudiye.
-**মা:** kitni door hai?
-**লোক:** paanch minute ka rasta hai.
-**মা:** bahut shukriya!
+**মা:** maaf kijiye, station kahaan hai?  
+উচ্চারণ: মাফ কিজিয়ে, স্টেশন কহাঁ হ্যায়?
+**লোক:** seedhe jaaiye, phir daayen taraf mudiye.  
+উচ্চারণ: সীধে জাইয়ে, ফির দায়েঁ তারফ মুড়িয়ে.
+**মা:** kitni door hai?  
+উচ্চারণ: কিতনি দূর হ্যায়?
+**লোক:** paanch minute ka rasta hai.  
+উচ্চারণ: পাঁচ মিনিট ক রস্ত হ্যায়.
+**মা:** bahut shukriya!  
+উচ্চারণ: বহুত শুকরিয়া!
 ### বাড়ি ফেরা
 
-**ছেলে:** maa, main aa gaya.
-**মা:** beta! Tum kab aaye?
-**ছেলে:** abhi aaya, maa. Aap kaisi hain?
-**মা:** main theek hoon. Baitho, khaana khao.
+**ছেলে:** maa, main aa gaya.  
+উচ্চারণ: মা, ম্যাঁ আ গয়.
+**মা:** beta! Tum kab aaye?  
+উচ্চারণ: বেটা! তুম কব আয়ে?
+**ছেলে:** abhi aaya, maa. Aap kaisi hain?  
+উচ্চারণ: অভি আয়া, মা. আপ ক্যায়সি হ্যাঁ?
+**মা:** main theek hoon. Baitho, khaana khao.  
+উচ্চারণ: ম্যাঁ ঠিক হুঁ. বৈঠো, খানা খও.
 ---
 
 ## ঘড়ি ও সময়ের বাক্য
@@ -656,7 +677,6 @@
 বাংলা ও হিন্দির অনেক বাক্য গঠনের ধরন কাছাকাছি। তাই একেবারে নতুন ব্যাকরণ মুখস্থ করার দরকার নেই। পরিচিত বাংলা বাক্যের সঙ্গে হিন্দি মিলিয়ে দেখুন।
 
 | বাংলা | হিন্দি | অর্থ |
-| --- | --- | --- |
 | আমি পানি চাই | mujhe paani chahiye | আমার পানি চাই |
 | তুমি কোথায় যাচ্ছ? | tum kahaan ja rahe ho? | তুমি কোথায় যাচ্ছ? |
 | সে বাড়িতে আছে | woh ghar par hai | সে বাড়িতে আছে |
@@ -678,7 +698,6 @@
 হিন্দিতে অনেক ক্রিয়া ও বিশেষণের রূপ বক্তা বা যার কথা বলা হচ্ছে তার লিঙ্গ অনুযায়ী বদলায়। বাংলায় সাধারণত এভাবে ক্রিয়ার রূপ বদলায় না।
 
 | পুরুষ | নারী | বাংলা অর্থ |
-| --- | --- | --- |
 | main ja raha hoon | main ja rahi hoon | আমি যাচ্ছি |
 | main kha raha hoon | main kha rahi hoon | আমি খাচ্ছি |
 | main aaunga | main aaungi | আমি আসব |
@@ -689,7 +708,6 @@
 ### ৩. পরিচিত সহায়ক শব্দ
 
 | হিন্দি | বাংলা ব্যবহার |
-| --- | --- |
 | hoon | আমি ... (যেমন: main theek hoon) |
 | hai | সে/এটা ... / আছে |
 | ho | তুমি ... |
@@ -714,7 +732,6 @@
 এগুলো বাংলা 'এ', 'থেকে', 'কে', 'উপর' ইত্যাদির মতো বাক্যে সম্পর্ক বোঝায়।
 
 | হিন্দি | বাংলা অর্থ | উদাহরণ |
-| --- | --- | --- |
 | mein | মধ্যে / -এ | ghar mein — ঘরের মধ্যে |
 | se | থেকে / দিয়ে | Bangladesh se — বাংলাদেশ থেকে |
 | ko | কে / -কে | mujhe paani do — আমাকে পানি দাও |
